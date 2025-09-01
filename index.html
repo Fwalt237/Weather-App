@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Forecast</h1>
+    <form id="search-form">
+      <input type="text" id="location-input" placeholder="Enter location" required />
+      <button type="submit">Get Weather</button>
+    </form>
+    <div class="toggle-unit">
+      <label>
+        <input type="radio" name="unit" value="metric" checked /> Celsius
+      </label>
+      <label>
+        <input type="radio" name="unit" value="imperial" /> Fahrenheit
+      </label>
+    </div>
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="weather-display" class="hidden">
+      <h2 id="location-name"></h2>
+      <img id="weather-icon" alt="Weather icon" />
+      <p id="description"></p>
+      <p id="temperature"></p>
+      <p id="feels-like"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

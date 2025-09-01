@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  transition: background-color 0.5s ease;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+form {
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 70%;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: none;
+  background-color: #0055a5;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-left: 5px;
+}
+
+button:hover {
+  background-color: #003f7d;
+}
+
+.toggle-unit {
+  margin-bottom: 20px;
+}
+
+#loading {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #0055a5;
+}
+
+.hidden {
+  display: none;
+}
+
+#weather-display img {
+  width: 80px;
+  height: 80px;
+}
+
+#weather-display p {
+  margin: 5px 0;
+}
+
+.clear {
+  background-color: #87CEEB;
+}
+
+.cloudy {
+  background-color: #B0C4DE;
+}
+
+.rain {
+  background-color: #778899;
+}
+
+.snow {
+  background-color: #DEF3F6;
+  color: #222;
+}
+
+.thunderstorm {
+  background-color: #555555;
+  color: white;
+}
+
+.mist {
+  background-color: #A9A9A9;
+  color: white;
+}
